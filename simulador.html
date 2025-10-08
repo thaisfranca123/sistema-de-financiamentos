@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Empréstimos | FinanciaFácil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>FinanciaFácil</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="simulador.html">Simulador</a>
+            <a href="solicitar.html">Solícitar Empréstimo</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Simulador de Parcelas</h2>
+            <form id="simuladorForm">
+                <label>Valor do empréstimo (R$):
+                    <input type="number" id="valor" value="1000" required>
+                </label>
+                <label>Prazo (meses):
+                    <input type="number" id="meses" value="12" required>
+                </label>
+                <Label>Taxa de juros mensal (%):
+                    <input type="number" id="taxa" value="1.5" step="0.1" required>
+                </Label>
+                <button type="submit" class="btn">Calcular</button>
+            </form>
+
+            <div id="resultado" class="resultado"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 FinanciaFácil</p>
+    </footer>
+
+    <script src="scripit.js"></script>
+
+</body>
+
+</html>

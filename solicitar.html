@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solicitar Empréstimo | FinanciaFácil</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>FinanciaFácil</h1>
+        <nav>
+            <a href="index.html">Inécio</a>
+            <a href="simulador.html">Simulador</a>
+            <a href="solicitar.html">Solicitar Empréstimo</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="card">
+            <h2>Solicitar Empréstimo</h2>
+            <form id="formEmprestimo">
+                <label>Nome completo:
+                    <input type="text" id="nome" required>
+                </label>
+                <label>CPF:
+                    <input type="text" id="cpf" maxlength="14" required placeholder="000.000.000-00">
+                </label>
+                <label>Valor desejado ($):
+                    <input type="number" id="valorSolicitado" required>
+                </label>
+                <label>Prazo (meses):
+                    <input type="number" id="prazo" required>
+                </label>
+                <button type="submit" class="btn">Enviar Solicitação</button>
+            </form>
+
+            <p id="mensagem" class="mensagem"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 FinanciaFácil</p>
+    </footer>
+
+    <script src="scripit.js"></script>
+</body>
+</html>
